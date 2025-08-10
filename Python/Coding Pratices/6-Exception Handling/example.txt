@@ -1,0 +1,2 @@
+Exception handling is a crucial aspect of programming in Python
+Allowing developers to manage runtime errors and unexpected situations that may arise during the execution of a program.
